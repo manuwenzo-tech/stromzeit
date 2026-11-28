@@ -1,0 +1,39 @@
+.ring-card {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+}
+.ring-label {
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.ring-hint-small {
+  font-size: 12px;
+}
+.ring {
+  position: relative;
+  width: 180px;
+  height: 180px;
+}
+.ring-fg {
+  transition: stroke-dashoffset 1s var(--ease);
+}
+.ring-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.ring-value {
+  font-size: 40px;
+  font-weight: 700;
+}
+.ring-hint {
+  margin: 0;
+  max-width: 240px;
+}

@@ -1,0 +1,74 @@
+.hero {
+  grid-column: span 2;
+  background: linear-gradient(160deg, var(--surface-hi) 0%, var(--surface) 70%);
+}
+@media (max-width: 760px) {
+  .hero {
+    grid-column: auto;
+  }
+}
+.hero-now {
+  font-size: 14px;
+}
+.hero-price-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 28px;
+}
+.hero-price {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.hero-value {
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.hero-unit {
+  font-size: 18px;
+  color: var(--text-2);
+}
+.level-cheap {
+  color: var(--green);
+}
+.level-mid {
+  color: var(--text);
+}
+.level-pricey {
+  color: var(--amber);
+}
+.level-pill {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  background: rgba(232, 236, 247, 0.08);
+}
+.level-pill.level-cheap {
+  background: var(--green-soft);
+}
+.level-pill.level-pricey {
+  background: var(--amber-soft);
+  color: var(--amber-2);
+}
+.hero-title {
+  margin: 0;
+  font-size: clamp(26px, 3.4vw, 40px);
+  line-height: 1.15;
+  font-weight: 700;
+  max-width: 720px;
+}
+.hero-range {
+  color: var(--green);
+  white-space: nowrap;
+}
+.hero-sub {
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.55;
+  max-width: 640px;
+}
